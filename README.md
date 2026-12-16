@@ -46,11 +46,3 @@ python verification/workpaper/run_workpaper.py --baselines v3     # 기준선 v3
 | `verification/public_*` | 공개 자료(생보협회 공시 환산, 보험개발원 경험생명표·INCOS 보험계약성적표) 입력과 추출 스크립트 |
 | `docs/README_원본프로젝트.md` | 확장 전 원본 프로젝트(해지율·할인율 민감도, 월간 자동 갱신) 설명 |
 | `term_life_bel_sensitivity.ipynb`, `run_pipeline.py` | 원본 프로젝트의 노트북과 파이프라인 |
-
-## 해소하지 못한 한계 (요약)
-- 사망률·해지율은 보험 가입자 전체 또는 회사 전체 평균이며 무해지 정기보험 전용 값이 아닙니다.
-- 할인율은 3% 고정입니다(감독 기준 할인곡선은 구하지 못했습니다). 사업비율은 임의 가정입니다.
-- 같은 규칙서를 따른 구현끼리의 일치라서 규칙 자체의 오류는 이 방식으로 잡히지 않습니다.
-- 공시 이탈률에 포함된 사망의 몫은 INCOS 실측으로 범위만 정했습니다(v3 기준 BEL +0.17~+0.9억).
-
-자세한 내용은 [CLAIMS.md](verification/CLAIMS.md) 7절을 보세요.
