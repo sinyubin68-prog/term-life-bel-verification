@@ -33,7 +33,7 @@ v3가 v2보다 현실적이라는 근거는 없습니다(시장 보험료와 비
 ## 직접 실행해 보기
 ```bash
 pip install -r requirements.txt
-python verification/workpaper/run_workpaper.py --baselines v3     # 검증 약 11건, 1~2분
+python verification/workpaper/run_workpaper.py --baselines v3     # 기준선 v3 검증 10건, 약 1~2분
 ```
 `verification/workpaper/runs/RUN_날짜시각_커밋/`에 `검증조서.csv`, 실행 정보(커밋·입력 해시), 로그, 체크리스트가 남습니다. 이전 실행 폴더는 보존됩니다.
 
